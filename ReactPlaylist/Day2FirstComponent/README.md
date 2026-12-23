@@ -1,6 +1,7 @@
-# First Component
+## First Component
 
-Key points covered:
+# Key points covered:
+
 What a component?
 How to use component ?
 What role components play in a React application?
